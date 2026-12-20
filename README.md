@@ -31,6 +31,7 @@ krot55@portfolio:~$ ls ./projects --starter -l
 | `[ queued ]` | **energy-forecast** | Hourly energy demand forecast vs a naive baseline | XGBoost · time series |
 | `[ queued ]` | **mcp-job-tracker** | MCP server: Claude manages a job-application tracker | FastMCP · Claude · SQLite |
 | `[ queued ]` | **llm-evals** | Test suite for an LLM app: LLM-as-judge, runs in CI | Claude API · pytest · Actions |
+| `[ live ]` | **[hand-tree](https://github.com/KRoT55/hand-tree)** | A 21,000-particle Christmas tree you build with your hands in the webcam · [live demo](https://krot55.github.io/hand-tree/) | HTML · three.js · MediaPipe |
 
 <sub>Every chart in these repos uses <a href="https://github.com/KRoT55/pstyle">pstyle</a> — my terminal-style visual identity for matplotlib and plotly.</sub>
 
