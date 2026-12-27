@@ -25,18 +25,18 @@ krot55@portfolio:~$ ls ./projects -l
 
 | status | project | what it does | stack |
 |:--:|---|---|---|
-| `[ live ]` | **[hand-tree](https://github.com/KRoT55/hand-tree)** | A 21,000-particle Christmas tree you build with your hands in the webcam · [live demo](https://krot55.github.io/hand-tree/) | HTML · three.js · MediaPipe |
-| `[ done ]` | **[mcp-job-tracker](https://github.com/KRoT55/mcp-job-tracker)** | MCP server: Claude manages a job-application tracker | MCP · Claude · SQLite |
-| `[ done ]` | **[product-analytics](https://github.com/KRoT55/product-analytics)** | Revenue dropped 27% in a month: SQL, funnel, cohorts and an A/B test find out why | DuckDB · pandas · Streamlit |
-| `[ done ]` | **[energy-forecast](https://github.com/KRoT55/energy-forecast)** | Day-ahead hourly electricity demand forecast vs the free baselines | XGBoost · time series |
-| `[ done ]` | **[netflix-analysis](https://github.com/KRoT55/netflix-analysis)** | What Netflix has been adding since 2015, plus a content-based recommender | pandas · scikit-learn |
-| `[ done ]` | **[ds-salaries](https://github.com/KRoT55/ds-salaries)** | What moves a data or AI salary, from 70,890 real records | pandas · Plotly |
-| `[ done ]` | **[ascii-art](https://github.com/KRoT55/ascii-art)** | Any video or image to colored ASCII art, 32 fps on one CPU core | numpy · OpenCV · ffmpeg |
-| `[ done ]` | **[time-travelers-exchange](https://github.com/KRoT55/time-travelers-exchange)** | Browser game: go back to 2009–2013 and try to buy cheap bitcoin | plain JavaScript · SVG |
-| `[ beta ]` | **[dev-signal](https://github.com/KRoT55/dev-signal)** | Weekly AI-dev digest: Python collects and counts, Claude writes through MCP, invented links are rejected | MCP · hybrid search · Claude |
-| `[ beta ]` | **[llm-evals](https://github.com/KRoT55/llm-evals)** | Test suite for an LLM app: code checks, a Claude judge and a CI gate | Claude API · pytest |
-| `[ beta ]` | **[weather-dashboard](https://github.com/KRoT55/weather-dashboard)** | 7-day forecast compared with 30 years of climate history | Python · Streamlit · Plotly |
-| `[ beta ]` | **[wildfire-map](https://github.com/KRoT55/wildfire-map)** | Two decades of satellite fire detections for four fire-prone countries | GeoPandas · NASA FIRMS |
+| `live` | **[hand-tree](https://github.com/KRoT55/hand-tree)** | A 21,000-particle Christmas tree you build with your hands in the webcam · [live demo](https://krot55.github.io/hand-tree/) | HTML · three.js · MediaPipe |
+| `done` | **[mcp-job-tracker](https://github.com/KRoT55/mcp-job-tracker)** | MCP server: Claude manages a job-application tracker | MCP · Claude · SQLite |
+| `done` | **[product-analytics](https://github.com/KRoT55/product-analytics)** | Revenue dropped 27% in a month: SQL, funnel, cohorts and an A/B test find out why | DuckDB · pandas · Streamlit |
+| `done` | **[energy-forecast](https://github.com/KRoT55/energy-forecast)** | Day-ahead hourly electricity demand forecast vs the free baselines | XGBoost · time series |
+| `done` | **[netflix-analysis](https://github.com/KRoT55/netflix-analysis)** | What Netflix has been adding since 2015, plus a content-based recommender | pandas · scikit-learn |
+| `done` | **[ds-salaries](https://github.com/KRoT55/ds-salaries)** | What moves a data or AI salary, from 70,890 real records | pandas · Plotly |
+| `done` | **[ascii-art](https://github.com/KRoT55/ascii-art)** | Any video or image to colored ASCII art, 32 fps on one CPU core | numpy · OpenCV · ffmpeg |
+| `done` | **[time-travelers-exchange](https://github.com/KRoT55/time-travelers-exchange)** | Browser game: go back to 2009–2013 and try to buy cheap bitcoin | plain JavaScript · SVG |
+| `beta` | **[dev-signal](https://github.com/KRoT55/dev-signal)** | Weekly AI-dev digest: Python collects and counts, Claude writes through MCP, invented links are rejected | MCP · hybrid search · Claude |
+| `beta` | **[llm-evals](https://github.com/KRoT55/llm-evals)** | Test suite for an LLM app: code checks, a Claude judge and a CI gate | Claude API · pytest |
+| `beta` | **[weather-dashboard](https://github.com/KRoT55/weather-dashboard)** | 7-day forecast compared with 30 years of climate history | Python · Streamlit · Plotly |
+| `beta` | **[wildfire-map](https://github.com/KRoT55/wildfire-map)** | Two decades of satellite fire detections for four fire-prone countries | GeoPandas · NASA FIRMS |
 
 <sub><code>beta</code>: built and tested, first full run on live data still to come.</sub>
 
