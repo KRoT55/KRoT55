@@ -31,12 +31,12 @@ krot55@portfolio:~$ ls ./projects -l
 | `done` | **[energy-forecast](https://github.com/KRoT55/energy-forecast)** | Day-ahead hourly electricity demand forecast vs the free baselines | XGBoost · time series |
 | `done` | **[netflix-analysis](https://github.com/KRoT55/netflix-analysis)** | What Netflix has been adding since 2015, plus a content-based recommender | pandas · scikit-learn |
 | `done` | **[ds-salaries](https://github.com/KRoT55/ds-salaries)** | What moves a data or AI salary, from 70,890 real records | pandas · Plotly |
+| `done` | **[wildfire-map](https://github.com/KRoT55/wildfire-map)** | 17.6M satellite fire detections: is it getting worse in four fire-prone countries? | pandas · matplotlib · NASA FIRMS |
+| `done` | **[weather-dashboard](https://github.com/KRoT55/weather-dashboard)** | 7-day forecast compared with 30 years of climate history | Python · Streamlit · Plotly |
 | `done` | **[ascii-art](https://github.com/KRoT55/ascii-art)** | Any video or image to colored ASCII art, 32 fps on one CPU core | numpy · OpenCV · ffmpeg |
 | `done` | **[time-travelers-exchange](https://github.com/KRoT55/time-travelers-exchange)** | Browser game: go back to 2009–2013 and try to buy cheap bitcoin | plain JavaScript · SVG |
 | `beta` | **[dev-signal](https://github.com/KRoT55/dev-signal)** | Weekly AI-dev digest: Python collects and counts, Claude writes through MCP, invented links are rejected | MCP · hybrid search · Claude |
 | `beta` | **[llm-evals](https://github.com/KRoT55/llm-evals)** | Test suite for an LLM app: code checks, a Claude judge and a CI gate | Claude API · pytest |
-| `beta` | **[weather-dashboard](https://github.com/KRoT55/weather-dashboard)** | 7-day forecast compared with 30 years of climate history | Python · Streamlit · Plotly |
-| `beta` | **[wildfire-map](https://github.com/KRoT55/wildfire-map)** | Two decades of satellite fire detections for four fire-prone countries | GeoPandas · NASA FIRMS |
 
 <sub><code>beta</code>: built and tested, first full run on live data still to come.</sub>
 
